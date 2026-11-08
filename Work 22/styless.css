@@ -1,0 +1,65 @@
+.text1::before {
+    content: "Текст до";
+    font-size: 24px;
+    color: red;
+    display: block;
+    margin-bottom: 10px;
+
+}
+.text1{
+    margin-top: 20px;
+    font-weight: bold;
+    border: 3px solid black;
+}
+.text2{
+    font-size: 24px;
+    color: red;
+    display: block;
+}
+.text2::before{
+    content: "Текст до";
+    font-size: 24px;
+    color: lightblue;
+    display: block;
+    margin-bottom: 10px;
+}
+.text3{
+    font-size: 24px;
+    display: block;
+}
+.text3::after{
+    content: "Текст после";
+    font-size: 24px;
+    color: lightgreen;
+    display: block;
+    margin-bottom: 10px;
+}
+.text4{
+    font-size: 24px;
+    display: block;
+}
+.text4::after{
+    content: "Текст после";
+    font-size: 24px;
+    color: lightcoral ;
+    display: block;
+    margin-bottom: 10px;
+}
+.text5{
+    font-size: 24px;
+    display: block;
+}
+.box1::before{
+    content: "~~~~~~~~~~~~~~~~";
+    display: block;
+    background: linear-gradient(green, rgba(177, 173, 230, 0.623));
+}
+.box1::after{
+    content: "~~~~~~~~~~~~~~~~";
+    display: block;
+    background: linear-gradient(aqua, lightblue);
+}
+.box1::first-letter{
+    font-size: bold;
+    width: 50px;
+}
