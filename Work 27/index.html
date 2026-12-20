@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let number=prompt("Введите число");
+        if (number>10){
+            console.log("Число больше 10");
+        } else if (number<10){
+            console.log("Число меньше 10");
+        } else {
+            console.log("Число равно 10");
+        }
+        let deleteFile = confirm("Удалить файл?");
+        if (deleteFile){
+            console.log("Файл удален");
+        } else {
+            console.log("Удаление отменено");
+        }
+        let age = Number(prompt("Введите ваш возраст"));
+        if (age <= 18){
+            console.log("Вы еще подросток");
+        } else if (age > 18 && age < 60){
+            console.log("Вы молодой взрослый");
+        } else{
+            console.log("Вы взрослый");
+        }
+        let parityNumber = prompt("Введите число");
+        if (parityNumber % 2 === 0){
+            console.log("Четное число");
+        } else {
+            console.log("Нечетное число");
+        }
+        let dayNumber = Number(prompt("Введите число от 1 до 7"));
+        switch (dayNumber) {
+            case 1:
+                console.log("Понедельник");
+                break;
+            case 2:
+                console.log("Вторник");
+                break;
+            case 3:
+                console.log("Среда");
+                break;
+            case 4:
+                console.log("Четверг");
+                break;
+            case 5:
+                console.log("Пятница");
+                break;
+            case 6:
+                console.log("Суббота");
+                break;
+            case 7:
+                console.log("Воскресенье");
+                break;
+            default:
+                console.log("Неверный ввод");
+        }
+    </script>
+</body>
+</html>
