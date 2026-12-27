@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const greet= function(name){
+            console.log("Привет, " + name);
+        }
+        greet("Алексей");
+        function SayHello(name){
+            console.log("Привет, " + name);
+        }
+        SayHello("Алексей");
+        SayHello("Lena");
+        function sum(a,b){
+            return a+b;
+        }
+        console.log(sum(5, 3));
+        function IsEven(number){
+            if (number % 2 === 0) {
+                return true;
+            } else {
+                return false;
+            }
+        }
+        console.log(IsEven(4));
+        console.log(IsEven(5));
+        function Max(a,b){
+            if (a>b){
+                return a;
+            } else if (a<b){
+                return b;
+            }
+            else{
+                return "Числа равны";
+            }
+            
+        }
+        console.log(Max(5, 10)); 
+        function getInitials(firstName, lastName) {
+            return firstName[0] + "." + lastName[0] + ".";
+        }
+
+        console.log(getInitials("Алиса", "Боброва"));
+        console.log(getInitials("Иван", "Петров"));
+        function square(number){
+            return number*number;
+        }
+        console.log(square(5));
+        function cube(number){
+            return square(number) * number;
+        }
+        console.log(cube(3));
+        const number= (a,b) => a+b;
+        console.log(number(5, 10));
+
+    </script>
+</body>
+</html>

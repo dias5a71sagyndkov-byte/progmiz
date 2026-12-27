@@ -21,10 +21,10 @@
         } else {
             console.log("Удаление отменено");
         }
-        let age = Number(prompt("Введите ваш возраст"));
-        if (age <= 18){
+        let age = prompt("Введите ваш возраст");
+        if (age<=18){
             console.log("Вы еще подросток");
-        } else if (age > 18 && age < 60){
+        } else if (18<age<60){ 
             console.log("Вы молодой взрослый");
         } else{
             console.log("Вы взрослый");
@@ -35,8 +35,8 @@
         } else {
             console.log("Нечетное число");
         }
-        let dayNumber = Number(prompt("Введите число от 1 до 7"));
-        switch (dayNumber) {
+        let dayNumber = prompt("Введите число от 1 до 7");
+        switch-case (dayNumber) {
             case 1:
                 console.log("Понедельник");
                 break;
